@@ -1,0 +1,29 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-03T21:44:40.714740Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-03T21:44:30.586584Z",
+      "mimetype": null,
+      "name": "azure.ipynb",
+      "path": "how_to/authentication/providers/azure.ipynb",
+      "size": 6760,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-03T21:44:40.714740Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-03T21:44:40.714740Z",
+  "mimetype": null,
+  "name": "providers",
+  "path": "how_to/authentication/providers",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}
