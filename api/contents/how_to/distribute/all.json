@@ -1,0 +1,29 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-11T12:55:53.142288Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-11T12:55:42.027228Z",
+      "mimetype": null,
+      "name": "uv.ipynb",
+      "path": "how_to/distribute/uv.ipynb",
+      "size": 5677,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-11T12:55:53.142288Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-11T12:55:53.142288Z",
+  "mimetype": null,
+  "name": "distribute",
+  "path": "how_to/distribute",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}
