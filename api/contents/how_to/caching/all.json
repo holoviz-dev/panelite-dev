@@ -1,0 +1,43 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:50:23.026760Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:50:11.515748Z",
+      "mimetype": null,
+      "name": "manual.ipynb",
+      "path": "how_to/caching/manual.ipynb",
+      "size": 2415,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-15T12:50:23.026931Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:50:11.516699Z",
+      "mimetype": null,
+      "name": "memoization.ipynb",
+      "path": "how_to/caching/memoization.ipynb",
+      "size": 9406,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:50:23.026931Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:50:23.026931Z",
+  "mimetype": null,
+  "name": "caching",
+  "path": "how_to/caching",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

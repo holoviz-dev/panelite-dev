@@ -1,0 +1,29 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-15T12:50:22.922786Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-15T12:49:47.870440Z",
+      "mimetype": "text/css",
+      "name": "custom.css",
+      "path": "_static/css/custom.css",
+      "size": 2105,
+      "type": "file",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-15T12:50:22.922786Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-15T12:50:22.922786Z",
+  "mimetype": null,
+  "name": "css",
+  "path": "_static/css",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}
